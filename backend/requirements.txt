@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+fastmcp
+sqlalchemy
+psycopg2-binary
+pydantic
+httpx
+groq
